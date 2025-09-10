@@ -1,0 +1,8 @@
+# Normalizar todos los archivos de texto automáticamente a LF
+* text=auto eol=lf
+
+# Archivos específicos
+*.css text
+*.json text
+*.js text
+*.html text
