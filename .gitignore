@@ -1,0 +1,71 @@
+# ==============================
+# 🚫 ARCHIVOS DEL SISTEMA
+# ==============================
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ==============================
+# 🚫 CONFIGURACIONES DE EDITORES
+# ==============================
+.vscode/
+.idea/
+*.swp
+
+# ==============================
+# 🚫 LOGS Y TEMPORALES
+# ==============================
+*.log
+*.tmp
+*.bak
+*.temp
+
+# ==============================
+# 🚫 NODE / GULP
+# ==============================
+node_modules/
+npm-debug.log*
+yarn-error.log
+package-lock.json
+
+# ==============================
+# 🚫 ARCHIVOS GENERADOS (BUILD)
+# ==============================
+# CSS y JS compilados por Gulp (pueden regenerarse)
+build/css/
+build/js/
+
+# Mapas de source (innecesarios en repo)
+*.map
+
+# ==============================
+# 🚫 COPIAS DE SEGURIDAD / ZIP
+# ==============================
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# ==============================
+# 🚫 BASES DE DATOS Y BACKUPS
+# ==============================
+*.sql
+*.db
+*.sqlite
+*.bak
+
+# ==============================
+# 🚫 CONFIGURACIONES DE SERVIDORES LOCALES
+# ==============================
+# XAMPP, MAMP, WAMP
+htdocs/
+phpmyadmin/
+apache/
+mysql/
+xampp-control.ini
+
+# ==============================
+# 🚫 OTROS ARCHIVOS OCULTOS
+# ==============================
+.env

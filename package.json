@@ -1,0 +1,33 @@
+{
+  "name": "proyecto-festival-de-musica",
+  "version": "1.0.0",
+  "description": "Aprendiendo SAS y npm",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "sass": "sass --watch src/scss/:built/css",
+    "dev": "gulp"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/21IRM21/Festival-de-Musica.git"
+  },
+  "keywords": [
+    "SASS",
+    "NPM",
+    "Gulp"
+  ],
+  "author": "Ivan Roldan Diseñador Web",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/21IRM21/Festival-de-Musica/issues"
+  },
+  "homepage": "https://github.com/21IRM21/Festival-de-Musica#readme",
+  "devDependencies": {
+    "glob": "^11.0.3",
+    "gulp": "^5.0.1",
+    "gulp-sass": "^6.0.1",
+    "sass": "^1.89.2",
+    "sharp": "^0.34.3"
+  }
+}
