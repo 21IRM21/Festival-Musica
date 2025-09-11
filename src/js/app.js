@@ -27,13 +27,11 @@ function crearGaleria() {
 
     // Genera las imágenes del 1 al 16
     for (let i = 1; i <= imagenesGaleria; i++) {
-        const imagen = document.createElement('IMG');
-        imagen.loading = 'Lazy';
-        imagen.width ="300";
-        imagen.height = "200";
-        imagen.src = `/src/img/gallery/thumb/${i}.jpg`; // Ruta de cada imagen
-        imagen.alt = 'Imagen Galeria ';
-        
+        const imagen = document.createElement('PICTURE');
+        imagen.innerHTML = `
+        <source srcset="build/img/gallery/thumb/${i}.avif" type="image/avif">
+        <source srcset="build/img/gallery/thumb/${i}.webp" type="image/webp">
+        <img loading="lazy" width="200" height="300" src="build/img/gallery/thumb/${i}.jpg" alt="imagen galeria">`;
 
         // Al hacer clic en la imagen, abre el modal con esa imagen
         imagen.onclick = function () {
@@ -45,11 +43,14 @@ function crearGaleria() {
     }
 }
 
-function mostrarImagen(i) { 
+function mostrarImagen(i) {
     // Crea el elemento <img> con la ruta y texto alternativo
-    const imagen = document.createElement('IMG');
-    imagen.src = `/src/img/gallery/full/${i}.jpg`;
-    imagen.alt = 'Imagen galeria ';
+    const imagen = document.createElement('PICTURE');
+    imagen.innerHTML = `
+    <source srcset="build/img/gallery/full/${i}.avif" type="image/avif">
+    <source srcset="build/img/gallery/full/${i}.webp" type="image/webp">
+    <img loading="lazy" width="200" height="300" src="build/img/gallery/full/${i}.jpg" alt="imagen galeria">
+`;
 
     // Crea el contenedor del modal y le asigna la clase
     const modal = document.createElement('DIV');
@@ -75,7 +76,7 @@ function mostrarImagen(i) {
 function cerrarModal() {
     // Selecciona el modal en pantalla
     const modal = document.querySelector('.modal');
-    
+
     // Añade la clase para animar la salida/desvanecimiento
     modal.classList.add('fadeOut');
 
@@ -125,13 +126,13 @@ function scrollNav() {
         // Escucha el clic en el enlace
         link.addEventListener('click', e => {
             e.preventDefault(); // Evita que el enlace cargue otra página
-            
+
             // Obtiene el valor del atributo href (ej: "#contacto")
             const sectionScroll = e.target.getAttribute('href');
-            
+
             // Selecciona la sección correspondiente en el DOM
             const section = document.querySelector(sectionScroll);
-            
+
             // Hace scroll suave hasta la sección
             section.scrollIntoView({
                 behavior: 'smooth'
